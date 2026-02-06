@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-surface-900 text-slate-100 antialiased;
+  font-feature-settings: "ss01" on, "ss02" on;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #0f1520;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #1c2638;
+  border-radius: 999px;
+  border: 2px solid #0f1520;
+}
+
+.map-region {
+  transition: fill 200ms ease, opacity 200ms ease, stroke 200ms ease;
+  fill: #253248;
+  stroke: #0b0f14;
+  stroke-width: 2;
+}
+
+.map-region.is-hovered,
+.map-region.is-selected {
+  fill: #5566ff;
+  opacity: 0.9;
+}
+
+.map-region.layer-faction-einheitspakt {
+  fill: #3c5aa6;
+}
+
+.map-region.layer-faction-ofn {
+  fill: #2f7bd6;
+}
+
+.map-region.layer-faction-co-prosperity {
+  fill: #8f5fd6;
+}
+
+.map-region.layer-ideo-natsoc {
+  fill: #a84545;
+}
+
+.map-region.layer-ideo-liberal-democracy {
+  fill: #3aa675;
+}
+
+.map-region.layer-ideo-military-dictatorship {
+  fill: #7b8c4a;
+}
+
+.tooltip {
+  @apply pointer-events-none absolute z-50 rounded-xl border border-white/10 bg-surface-700/95 px-3 py-2 text-xs text-slate-100 shadow-card;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-surface-800/80 shadow-card;
+}

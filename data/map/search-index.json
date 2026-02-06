@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Germany",
+    "slug": "countries/germany",
+    "type": "country",
+    "keywords": ["Reich", "Speer", "Einheitspakt", "Europe"]
+  },
+  {
+    "title": "United States",
+    "slug": "countries/united-states",
+    "type": "country",
+    "keywords": ["OFN", "Washington", "America"]
+  },
+  {
+    "title": "South African War",
+    "slug": "events/south-african-war",
+    "type": "event",
+    "keywords": ["Africa", "Proxy War", "1960s"]
+  },
+  {
+    "title": "Albert Speer",
+    "slug": "leaders/albert-speer",
+    "type": "leader",
+    "keywords": ["Germany", "Reformer", "Reich"]
+  }
+]

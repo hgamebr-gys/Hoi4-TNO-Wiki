@@ -1,0 +1,37 @@
+{
+  "GER": {
+    "name": "Germany",
+    "slug": "countries/germany",
+    "faction": "Einheitspakt",
+    "ideology": "National Socialism",
+    "tags": ["country", "europe"]
+  },
+  "USA": {
+    "name": "United States",
+    "slug": "countries/united-states",
+    "faction": "OFN",
+    "ideology": "Liberal Democracy",
+    "tags": ["country", "americas"]
+  },
+  "BRA": {
+    "name": "Brazil",
+    "slug": "countries/brazil",
+    "faction": "OFN",
+    "ideology": "Military Dictatorship",
+    "tags": ["country", "americas"]
+  },
+  "RUS_WEST": {
+    "name": "West Russian Revolutionary Front",
+    "slug": "countries/west-russia",
+    "faction": "Einheitspakt",
+    "ideology": "Military Dictatorship",
+    "tags": ["country", "eurasia"]
+  },
+  "JAP": {
+    "name": "Japan",
+    "slug": "countries/japan",
+    "faction": "Co-Prosperity Sphere",
+    "ideology": "National Socialism",
+    "tags": ["country", "asia"]
+  }
+}
